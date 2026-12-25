@@ -72,7 +72,7 @@ function list100Threads($endpoint,$cursor,$cursorMaxCount,$limit) {
 				$threadDetailsSession = curl_init($getThreadDetails);
 				curl_setopt($threadDetailsSession,CURLOPT_POST,1);
 				curl_setopt($threadDetailsSession,CURLOPT_POSTFIELDS,'');
-				curl_setopt($threadDetailsSession,CURLOPT_RETURNTRANSFER,1); // prevents the output from being displayed on the pgae
+				curl_setopt($threadDetailsSession,CURLOPT_RETURNTRANSFER,1); // prevents the output from being displayed on the page
 				$data = curl_exec($threadDetailsSession);
 				curl_close($threadDetailsSession);
 				echo '<h4>Same comment by the same author. Post '.$posts[$post_checked_against] -> id.' was deleted.</h4>';

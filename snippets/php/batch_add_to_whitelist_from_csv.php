@@ -35,7 +35,7 @@ Response:
 
 			foreach ( $emails->response as $email )
 				{
-				echo "{$email->value} was added to the whitelist><br />";
+				echo "{$email->value} was added to the whitelist<br />";
 				}
 
     	}

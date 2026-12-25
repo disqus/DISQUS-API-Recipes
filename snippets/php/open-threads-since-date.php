@@ -73,7 +73,7 @@ function list100Threads($endpoint,$cursor,$cursorMaxCount) {
 			$openThreadSession = curl_init($openThread);
 			curl_setopt($openThreadSession,CURLOPT_POST,1);
 			curl_setopt($openThreadSession,CURLOPT_POSTFIELDS,'');
-			curl_setopt($openThreadSession,CURLOPT_RETURNTRANSFER,1); // prevents the output from being displayed on the pgae
+			curl_setopt($openThreadSession,CURLOPT_RETURNTRANSFER,1); // prevents the output from being displayed on the page
 			$result = curl_exec($openThreadSession);
 			curl_close($openThreadSession);
 			echo "Thread was closed. Opened.<br />";
