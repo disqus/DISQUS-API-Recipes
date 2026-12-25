@@ -1,6 +1,6 @@
 <?php
 
-//This is a all-in-one example of API authentication and making API calls using OAuth
+//This is an all-in-one example of API authentication and making API calls using OAuth
 //More information on using OAuth with Disqus can be found here: http://disqus.com/api/docs/auth/
 
 error_reporting(E_ALL ^ E_NOTICE) ;
@@ -60,7 +60,7 @@ $data = curl_exec($ch);
 //close connection
 curl_close($ch);
 
-//turn the string into a object
+//turn the string into an object
 $auth_results = json_decode($data);
 
 
@@ -87,7 +87,7 @@ echo $auth_results->access_token;
           $param_string = '';
 
           
-          //Build the endpiont from the fields selected and put add it to the string.
+          //Build the endpoint from the fields selected and add it to the string.
        
           //foreach($params as $key=>$value) { $param_string .= $key.'='.$value.'&'; }
           foreach($oauth_params as $key=>$value) { $param_string .= $key.'='.$value.'&'; }
@@ -103,7 +103,7 @@ echo $auth_results->access_token;
           curl_setopt($session, CURLOPT_RETURNTRANSFER, true);
           curl_setopt($session,CURLOPT_FOLLOWLOCATION,true);
 
-          // execute GET and get the session backs
+          // execute GET and get the session back
           $results = curl_exec($session);
           // close connection
           curl_close($session);
